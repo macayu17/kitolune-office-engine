@@ -1,0 +1,13 @@
+diff --git i/external/expat/StaticLibrary_expat.mk w/external/expat/StaticLibrary_expat.mk
+index 4d4cb6940..a7677d469 100644
+--- i/external/expat/StaticLibrary_expat.mk
++++ w/external/expat/StaticLibrary_expat.mk
+@@ -47,7 +47,7 @@ $(eval $(call gb_StaticLibrary_add_generated_cobjects,expat,\
+ 	UnpackedTarball/expat/lib/random_dev_urandom \
+ 	UnpackedTarball/expat/lib/random_getrandom \
+ ))
+-else ifeq ($(OS),MACOSX)
++else ifneq ($(filter EMSCRIPTEN MACOSX,$(OS)),)
+ $(eval $(call gb_StaticLibrary_add_generated_cobjects,expat,\
+ 	UnpackedTarball/expat/lib/random_dev_urandom \
+ ))

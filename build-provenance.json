@@ -1,0 +1,50 @@
+{
+  "status": "built and verified 2026-12-09",
+  "libreoffice": {
+    "tag": "libreoffice-25.8.7.3",
+    "commit": "30742500f2d3eb4366ac312fa33d3dcabdb3eba5"
+  },
+  "emsdk": {
+    "commit": "62ecf50c5abc884c8f57b4f16e24ef42e8dcf91b",
+    "version": "3.1.46",
+    "emscriptenCommit": "19607820c447a13fd8d0b7680c56148427d6e1b8",
+    "llvmCommit": "75501f53624de92aafce2f1da698b249a7293dc7",
+    "nodeVersion": "24.19.0"
+  },
+  "parallelism": 8,
+  "configEvidence": {
+    "DISABLE_GUI": "TRUE",
+    "ENABLE_QT5": "",
+    "ENABLE_QT6": "",
+    "CPPUNIT": "used only by test libraries; no CppUnit symbols in soffice.wasm",
+    "Qt": "no Qt, GTK or other GUI toolkit symbols in soffice.wasm"
+  },
+  "recipeSha256": {
+    "build.sh": "feea568b5a7566cc6481ac9b5cf5c9b2bfa00f733f32ca6ea9125c3f5702802e",
+    "autogen.input": "8284f98bab5402457be370415d4a8b32cd4d3b84cb4b467849ceb022576bf5e7",
+    "patches/0001-expat-use-dev-urandom-on-emscripten.patch": "c8add515098c79520d9f8745823eb23c08e5c21787567af6a2cdea6a261b28ca",
+    "patches/0002-basic-define-isVBAEnabled-without-scripting.patch": "240320d9c03a728bdeea341b52e4f0f1b3d927beb5db0c19c6268655bcf3b28c"
+  },
+  "outputs": {
+    "soffice.js": {
+      "bytes": 794699,
+      "sha256": "365552e0730afe4ad1cd01cc1413d8aa5c6d46e53c803afb007b11bdffc9a1e4"
+    },
+    "soffice.worker.js": {
+      "bytes": 3185,
+      "sha256": "e0aee5352e2ed5f9bc2ac47276fa2ce458f7abec5571ec063767d4aea81fdc80"
+    },
+    "soffice.wasm": {
+      "bytes": 153160564,
+      "sha256": "82a93e13e3fbac1a6bbaa6e0232b58223e446eb8759dcd59ba3599f91a45f6d8"
+    },
+    "soffice.data": {
+      "bytes": 100767954,
+      "sha256": "1d9cc6774af7ede7b29c2b1ee9e9953f288badc795e62638eccfad05580482df"
+    },
+    "soffice.data.js.metadata": {
+      "bytes": 216902,
+      "sha256": "af9bae24da0b73b51fd5bb8acf4988b8fc498d39fd53f1b1d9780acda0d80ebc"
+    }
+  }
+}

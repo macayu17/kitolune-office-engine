@@ -1,0 +1,34 @@
+diff --git i/basic/source/runtime/runtime.cxx w/basic/source/runtime/runtime.cxx
+index ae48fc113..7ef881820 100644
+--- i/basic/source/runtime/runtime.cxx
++++ w/basic/source/runtime/runtime.cxx
+@@ -78,6 +78,17 @@ using namespace com::sun::star::script;
+ 
+ using namespace ::com::sun::star;
+ 
++#if HAVE_FEATURE_SCRIPTING
++bool SbiRuntime::isVBAEnabled()
++{
++    SbiInstance* pInst = GetSbData()->pInst;
++    return pInst && pInst->pRun && pInst->pRun->bVBAEnabled;
++}
++#else
++// The sbx value code calls this in every build; without scripting no BASIC (and so no VBA) runs.
++bool SbiRuntime::isVBAEnabled() { return false; }
++#endif
++
+ #if HAVE_FEATURE_SCRIPTING
+ 
+ static void lcl_clearImpl( SbxVariableRef const & refVar, SbxDataType const & eType );
+@@ -109,11 +120,6 @@ private:
+ };
+ }
+ 
+-bool SbiRuntime::isVBAEnabled()
+-{
+-    SbiInstance* pInst = GetSbData()->pInst;
+-    return pInst && pInst->pRun && pInst->pRun->bVBAEnabled;
+-}
+ 
+ void StarBASIC::SetVBAEnabled( bool bEnabled )
+ {

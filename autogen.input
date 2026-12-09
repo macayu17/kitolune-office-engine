@@ -1,0 +1,9 @@
+--disable-debug
+--disable-crashdump
+--host=wasm32-local-emscripten
+--disable-gui
+--with-wasm-module=calc writer impress
+--with-package-format=emscripten
+--with-external-tar=TARBALLS_DIR
+--enable-ccache
+--with-build-platform-configure-options=--enable-ccache

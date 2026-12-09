@@ -1,0 +1,681 @@
+{
+  "scope": "Fetched build-input archives, including host/test-only dependencies. This is not yet the final linked-runtime dependency closure.",
+  "libreofficeCommit": "30742500f2d3eb4366ac312fa33d3dcabdb3eba5",
+  "sourceManifest": "LibreOffice download.lst and Makefile.fetch at the pinned commit",
+  "coreSourceUrl": "https://github.com/LibreOffice/core/archive/30742500f2d3eb4366ac312fa33d3dcabdb3eba5.tar.gz",
+  "emsdkSourceUrl": "https://github.com/emscripten-core/emsdk/archive/62ecf50c5abc884c8f57b4f16e24ef42e8dcf91b.tar.gz",
+  "archives": [
+    {
+      "name": "1725634df4bb3dcb1b2c91a6175f8789-GentiumBasic_1102.zip",
+      "bytes": 811606,
+      "sha256": "2f1a2c5491d7305dffd3520c6375d2f3e14931ee35c6d8ae1e8f098bf1a7b3cc",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/1725634df4bb3dcb1b2c91a6175f8789-GentiumBasic_1102.zip",
+      "makeVariable": "FONT_GENTIUM_TARBALL"
+    },
+    {
+      "name": "1f5def51ca0026cd192958ef07228b52-rasqal-0.9.33.tar.gz",
+      "bytes": 1595647,
+      "sha256": "6924c9ac6570bd241a9669f83b467c728a322470bf34f4b2da4f69492ccfd97c",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/1f5def51ca0026cd192958ef07228b52-rasqal-0.9.33.tar.gz",
+      "makeVariable": "RASQAL_TARBALL"
+    },
+    {
+      "name": "33e1e61fab06a547851ed308b4ffef42-dejavu-fonts-ttf-2.37.zip",
+      "bytes": 5522795,
+      "sha256": "7576310b219e04159d35ff61dd4a4ec4cdba4f35c00e002a136f00e96a908b0a",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/33e1e61fab06a547851ed308b4ffef42-dejavu-fonts-ttf-2.37.zip",
+      "makeVariable": "FONT_DEJAVU_TARBALL"
+    },
+    {
+      "name": "368f114c078f94214a308a74c7e991bc-crosextrafonts-20130214.tar.gz",
+      "bytes": 112756,
+      "sha256": "c48d1c2fd613c9c06c959c34da7b8388059e2408d2bb19845dc3ed35f76e4d09",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/368f114c078f94214a308a74c7e991bc-crosextrafonts-20130214.tar.gz",
+      "makeVariable": "FONT_CALADEA_TARBALL"
+    },
+    {
+      "name": "5ade6ae2a99bc1e9e57031ca88d36dad-hyphen-2.8.8.tar.gz",
+      "bytes": 638369,
+      "sha256": "304636d4eccd81a14b6914d07b84c79ebb815288c76fe027b9ebff6ff24d5705",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/5ade6ae2a99bc1e9e57031ca88d36dad-hyphen-2.8.8.tar.gz",
+      "makeVariable": "HYPHEN_TARBALL"
+    },
+    {
+      "name": "Agdasima-2.002.zip",
+      "bytes": 51020,
+      "sha256": "b4c17499f8bc183320ffdcf1f8491c778dd68a237adc056dc08e1fcb2da488f3",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/Agdasima-2.002.zip",
+      "makeVariable": "FONT_AGDASIMA_TARBALL"
+    },
+    {
+      "name": "Amiri-1.001.zip",
+      "bytes": 1027892,
+      "sha256": "cae999a9fc5638cb69cf0812e8bca1437ef1ebbf094f8b3c5b3f0a3ea2ef8c3a",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/Amiri-1.001.zip",
+      "makeVariable": "FONT_AMIRI_TARBALL"
+    },
+    {
+      "name": "Bacasime_Antique-2.000.zip",
+      "bytes": 35088,
+      "sha256": "81127cebc97d4ee0b950c2bc2d6be0ed29abfe0d5988435eb9a39e382557250a",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/Bacasime_Antique-2.000.zip",
+      "makeVariable": "FONT_BACASIME_ANTIQUE_TARBALL"
+    },
+    {
+      "name": "Belanosima-2.000.zip",
+      "bytes": 121362,
+      "sha256": "9c30e9e7cdb0797b651113a77f6b789659b8d8598a466b2ba92754e9dec30449",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/Belanosima-2.000.zip",
+      "makeVariable": "FONT_BELANOSIMA_TARBALL"
+    },
+    {
+      "name": "Caprasimo-1.001.zip",
+      "bytes": 46398,
+      "sha256": "f066d27cfc99b6601083be102d08b4039da8d2834e2795aabd890f16c6fd1b9b",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/Caprasimo-1.001.zip",
+      "makeVariable": "FONT_CAPRASIMO_TARBALL"
+    },
+    {
+      "name": "Lugrasimo-1.001.zip",
+      "bytes": 37242,
+      "sha256": "db24dff31e8ddf6a113556c947a219f9534b072852e9ce2079a08c94854a7503",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/Lugrasimo-1.001.zip",
+      "makeVariable": "FONT_LUGRASIMO_TARBALL"
+    },
+    {
+      "name": "Lumanosimo-1.010.zip",
+      "bytes": 43490,
+      "sha256": "d4545ad6afded9a55d9a7728cfc7453cf5637861db87aafe0a730676a0cb960f",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/Lumanosimo-1.010.zip",
+      "makeVariable": "FONT_LUMANOSIMO_TARBALL"
+    },
+    {
+      "name": "Lunasima-2.009.zip",
+      "bytes": 394416,
+      "sha256": "4302809cf4b95b481bec53de87484d919b391c90a518d065f6c775fd435a5393",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/Lunasima-2.009.zip",
+      "makeVariable": "FONT_LUNASIMA_TARBALL"
+    },
+    {
+      "name": "NotoKufiArabic-v2.110.zip",
+      "bytes": 4810990,
+      "sha256": "34390882c196f032811f2a3db8982c1e839f69aae3e4c2c1fdd63203150690df",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoKufiArabic-v2.110.zip",
+      "makeVariable": "FONT_NOTO_KUFI_ARABIC_TARBALL"
+    },
+    {
+      "name": "NotoNaskhArabic-v2.021.zip",
+      "bytes": 2922060,
+      "sha256": "6c050ab9bd087d69b733c505a7576e60c528c2f33cd7b91005a5bd7da4514032",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoNaskhArabic-v2.021.zip",
+      "makeVariable": "FONT_NOTO_NASKH_ARABIC_TARBALL"
+    },
+    {
+      "name": "NotoSans-v2.015.zip",
+      "bytes": 117491253,
+      "sha256": "0c34df072a3fa7efbb7cbf34950e1f971a4447cffe365d3a359e2d4089b958f5",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoSans-v2.015.zip",
+      "makeVariable": "FONT_NOTO_SANS_TARBALL"
+    },
+    {
+      "name": "NotoSansArabic-v2.010.zip",
+      "bytes": 21788671,
+      "sha256": "a5a34ac1ea01d0d71c083f99440ebfb1f64224474a0d88bb7ef0e2f8d9a996d2",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoSansArabic-v2.010.zip",
+      "makeVariable": "FONT_NOTO_SANS_ARABIC_TARBALL"
+    },
+    {
+      "name": "NotoSansArmenian-v2.008.zip",
+      "bytes": 4472441,
+      "sha256": "eab89b99e134177ca6a3f9f0412a7cb812aafceb13175d686b4c45cb237f64ac",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoSansArmenian-v2.008.zip",
+      "makeVariable": "FONT_NOTO_SANS_ARMENIAN_TARBALL"
+    },
+    {
+      "name": "NotoSansGeorgian-v2.005.zip",
+      "bytes": 6705397,
+      "sha256": "10e85011008108308e6feab0408242acb07804da61ede3d3ff236461ae07ab1b",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoSansGeorgian-v2.005.zip",
+      "makeVariable": "FONT_NOTO_SANS_GEORGIAN_TARBALL"
+    },
+    {
+      "name": "NotoSansHebrew-v3.001.zip",
+      "bytes": 3734185,
+      "sha256": "df0a71814b4e63644cf40fcc4529111b61266b7a2dafbe95068b29a7520cc3cb",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoSansHebrew-v3.001.zip",
+      "makeVariable": "FONT_NOTO_SANS_HEBREW_TARBALL"
+    },
+    {
+      "name": "NotoSansLao-v2.003.zip",
+      "bytes": 4825278,
+      "sha256": "5a87c31b1a40ef8147c1e84437e5f0ceba2d4dbbfc0b56a65821ad29870da8c0",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoSansLao-v2.003.zip",
+      "makeVariable": "FONT_NOTO_SANS_LAO_TARBALL"
+    },
+    {
+      "name": "NotoSansLisu-v2.102.zip",
+      "bytes": 513379,
+      "sha256": "b12a1ff762680681b7ce4d98dd29a7f54d90f5bcadd10c955afc640a27b3a268",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoSansLisu-v2.102.zip",
+      "makeVariable": "FONT_NOTO_SANS_LISU_TARBALL"
+    },
+    {
+      "name": "NotoSerif-v2.015.zip",
+      "bytes": 70637713,
+      "sha256": "0e9a43c8a4b94ac76f55069ed1d7385bbcaf6b99527a94deb5619e032b7e76c1",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoSerif-v2.015.zip",
+      "makeVariable": "FONT_NOTO_SERIF_TARBALL"
+    },
+    {
+      "name": "NotoSerifArmenian-v2.008.zip",
+      "bytes": 4889280,
+      "sha256": "b21c198a4c76ae598a304decefb3b5c2a4c2d4c3ae226728eff359185f291c6f",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoSerifArmenian-v2.008.zip",
+      "makeVariable": "FONT_NOTO_SERIF_ARMENIAN_TARBALL"
+    },
+    {
+      "name": "NotoSerifGeorgian-v2.003.zip",
+      "bytes": 8400489,
+      "sha256": "cfb41a264b97d463bab6807a5be937ba4a6ddcfa93d519a21b98b0ba73ca27d4",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoSerifGeorgian-v2.003.zip",
+      "makeVariable": "FONT_NOTO_SERIF_GEORGIAN_TARBALL"
+    },
+    {
+      "name": "NotoSerifHebrew-v2.004.zip",
+      "bytes": 4622961,
+      "sha256": "99523f4f21051495f18cbd5169ed0d1e9b395eefe770fece1844a4a7a00c46da",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoSerifHebrew-v2.004.zip",
+      "makeVariable": "FONT_NOTO_SERIF_HEBREW_TARBALL"
+    },
+    {
+      "name": "NotoSerifLao-v2.003.zip",
+      "bytes": 5587972,
+      "sha256": "e96a303d3347790b0ef3db274971a989a736ce766ec9ea1bea0e1458568a80b2",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/NotoSerifLao-v2.003.zip",
+      "makeVariable": "FONT_NOTO_SERIF_LAO_TARBALL"
+    },
+    {
+      "name": "ReemKufi-2.0.zip",
+      "bytes": 226574,
+      "sha256": "94ae468fd88f37011607f03466bfc3a03fb617682b7bac6419b70de94cac22f0",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/ReemKufi-2.0.zip",
+      "makeVariable": "FONT_REEM_TARBALL"
+    },
+    {
+      "name": "Scheherazade-2.100.zip",
+      "bytes": 1114645,
+      "sha256": "251c8817ceb87d9b661ce1d5b49e732a0116add10abc046be4b8ba5196e149b5",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/Scheherazade-2.100.zip",
+      "makeVariable": "FONT_SCHEHERAZADE_TARBALL"
+    },
+    {
+      "name": "alef-1.001.tar.gz",
+      "bytes": 93498,
+      "sha256": "b98b67602a2c8880a1770f0b9e37c190f29a7e2ade5616784f0b89fbdb75bf52",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/alef-1.001.tar.gz",
+      "makeVariable": "FONT_ALEF_TARBALL"
+    },
+    {
+      "name": "boost_1_88_0.tar.xz",
+      "bytes": 21005176,
+      "sha256": "5c67a448c562f1606e38203ba7ed7e8d7453581b6b9ca324e96205eae0da5ff8",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/boost_1_88_0.tar.xz",
+      "makeVariable": "BOOST_TARBALL"
+    },
+    {
+      "name": "box2d-2.4.1.tar.gz",
+      "bytes": 1224516,
+      "sha256": "d6b4650ff897ee1ead27cf77a5933ea197cbeef6705638dd181adc2e816b23c2",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/box2d-2.4.1.tar.gz",
+      "makeVariable": "BOX2D_TARBALL"
+    },
+    {
+      "name": "c74b7223abe75949b4af367942d96c7a-crosextrafonts-carlito-20130920.tar.gz",
+      "bytes": 1169488,
+      "sha256": "4bd12b6cbc321c1cf16da76e2c585c925ce956a08067ae6f6c64eff6ccfdaf5a",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/c74b7223abe75949b4af367942d96c7a-crosextrafonts-carlito-20130920.tar.gz",
+      "makeVariable": "FONT_CARLITO_TARBALL"
+    },
+    {
+      "name": "cairo-1.17.6.tar.xz",
+      "bytes": 35055900,
+      "sha256": "4eebc4c2bad0402bc3f501db184417094657d111fb6c06f076a82ea191fe1faf",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/cairo-1.17.6.tar.xz",
+      "makeVariable": "CAIRO_TARBALL"
+    },
+    {
+      "name": "cppunit-1.15.1.tar.gz",
+      "bytes": 814363,
+      "sha256": "89c5c6665337f56fd2db36bc3805a5619709d51fb136e51937072f63fcc717a7",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/cppunit-1.15.1.tar.gz",
+      "makeVariable": "CPPUNIT_TARBALL"
+    },
+    {
+      "name": "culmus-0.140.tar.gz",
+      "bytes": 1958577,
+      "sha256": "6daed104481007752a76905000e71c0093c591c8ef3017d1b18222c277fc52e3",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/culmus-0.140.tar.gz",
+      "makeVariable": "FONT_CULMUS_TARBALL"
+    },
+    {
+      "name": "curl-8.14.1.tar.xz",
+      "bytes": 2817248,
+      "sha256": "f4619a1e2474c4bbfedc88a7c2191209c8334b48fa1f4e53fd584cc12e9120dd",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/curl-8.14.1.tar.xz",
+      "makeVariable": "CURL_TARBALL"
+    },
+    {
+      "name": "dragonbox-1.1.3.tar.gz",
+      "bytes": 4337233,
+      "sha256": "09d63b05e9c594ec423778ab59b7a5aa1d76fdd71d25c7048b0258c4ec9c3384",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/dragonbox-1.1.3.tar.gz",
+      "makeVariable": "DRAGONBOX_TARBALL"
+    },
+    {
+      "name": "dtoa-20180411.tgz",
+      "bytes": 48893,
+      "sha256": "0082d0684f7db6f62361b76c4b7faba19e0c7ce5cb8e36c4b65fea8281e711b4",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/dtoa-20180411.tgz",
+      "makeVariable": "DTOA_TARBALL"
+    },
+    {
+      "name": "e5be03eda13ef68aabab6e42aa67715e-redland-1.0.17.tar.gz",
+      "bytes": 1621566,
+      "sha256": "de1847f7b59021c16bdc72abb4d8e2d9187cd6124d69156f3326dd34ee043681",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/e5be03eda13ef68aabab6e42aa67715e-redland-1.0.17.tar.gz",
+      "makeVariable": "REDLAND_TARBALL"
+    },
+    {
+      "name": "e7a384790b13c29113e22e596ade9687-LinLibertineG-20120116.zip",
+      "bytes": 6651982,
+      "sha256": "54adcb2bc8cac0927a647fbd9362f45eff48130ce6e2379dc3867643019e08c5",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/e7a384790b13c29113e22e596ade9687-LinLibertineG-20120116.zip",
+      "makeVariable": "FONT_LINLIBERTINEG_TARBALL"
+    },
+    {
+      "name": "expat-2.8.0.tar.xz",
+      "bytes": 511328,
+      "sha256": "a37bfae0aa9775bd8521ebd85dc456d486f0ff31138f6c91fd902ea732624542",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/expat-2.8.0.tar.xz",
+      "makeVariable": "EXPAT_TARBALL"
+    },
+    {
+      "name": "f543e6e2d7275557a839a164941c0a86e5f2c3f2a0042bfc434c88c6dde9e140-opens___.ttf",
+      "bytes": 207992,
+      "sha256": "f543e6e2d7275557a839a164941c0a86e5f2c3f2a0042bfc434c88c6dde9e140",
+      "sourceUrl": "https://dev-www.libreoffice.org/extern/f543e6e2d7275557a839a164941c0a86e5f2c3f2a0042bfc434c88c6dde9e140-opens___.ttf",
+      "makeVariable": "OPENSYMBOL_TTF"
+    },
+    {
+      "name": "fontconfig-2.17.1.tar.xz",
+      "bytes": 1326312,
+      "sha256": "9f5cae93f4fffc1fbc05ae99cdfc708cd60dfd6612ffc0512827025c026fa541",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/fontconfig-2.17.1.tar.xz",
+      "makeVariable": "FONTCONFIG_TARBALL"
+    },
+    {
+      "name": "freetype-2.14.3.tar.xz",
+      "bytes": 2670220,
+      "sha256": "36bc4f1cc413335368ee656c42afca65c5a3987e8768cc28cf11ba775e785a5f",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/freetype-2.14.3.tar.xz",
+      "makeVariable": "FREETYPE_TARBALL"
+    },
+    {
+      "name": "frozen-1.2.0.tar.gz",
+      "bytes": 187169,
+      "sha256": "ed8339c017d7c5fe019ac2c642477f435278f0dc643c1d69d3f3b1e95915e823",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/frozen-1.2.0.tar.gz",
+      "makeVariable": "FROZEN_TARBALL"
+    },
+    {
+      "name": "glm-1.0.2.zip",
+      "bytes": 6242675,
+      "sha256": "be64032585415ca7dbea0d614915bb8eec012adf7b4d4fea7ff6b5bd3e0b906a",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/glm-1.0.2.zip",
+      "makeVariable": "GLM_TARBALL"
+    },
+    {
+      "name": "graphite2-minimal-1.3.14.tgz",
+      "bytes": 149974,
+      "sha256": "b8e892d8627c41888ff121e921455b9e2d26836978f2359173d19825da62b8fc",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/graphite2-minimal-1.3.14.tgz",
+      "makeVariable": "GRAPHITE_TARBALL"
+    },
+    {
+      "name": "harfbuzz-12.3.0.tar.xz",
+      "bytes": 18580220,
+      "sha256": "8660ebd3c27d9407fc8433b5d172bafba5f0317cb0bb4339f28e5370c93d42b7",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/harfbuzz-12.3.0.tar.xz",
+      "makeVariable": "HARFBUZZ_TARBALL"
+    },
+    {
+      "name": "hunspell-1.7.2.tar.gz",
+      "bytes": 1536202,
+      "sha256": "11ddfa39afe28c28539fe65fc4f1592d410c1e9b6dd7d8a91ca25d85e9ec65b8",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/hunspell-1.7.2.tar.gz",
+      "makeVariable": "HUNSPELL_TARBALL"
+    },
+    {
+      "name": "icu4c-77_1-data.zip",
+      "bytes": 19708389,
+      "sha256": "1e08bfafa442260ccabf9a872d4eab12de813d42b90769df056bab032b37e1d3",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/icu4c-77_1-data.zip",
+      "makeVariable": "ICU_DATA_TARBALL"
+    },
+    {
+      "name": "icu4c-77_1-src.tgz",
+      "bytes": 27384265,
+      "sha256": "588e431f77327c39031ffbb8843c0e3bc122c211374485fa87dc5f3faff24061",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/icu4c-77_1-src.tgz",
+      "makeVariable": "ICU_TARBALL"
+    },
+    {
+      "name": "language-subtag-registry-2026-05-05.tar.bz2",
+      "bytes": 79800,
+      "sha256": "5c728b7ca4d3c7ba6810c46df28fd906f617e7c7f43d04721fe200037dce308e",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/language-subtag-registry-2026-05-05.tar.bz2",
+      "makeVariable": "LANGTAGREG_TARBALL"
+    },
+    {
+      "name": "lcms2-2.18.tar.gz",
+      "bytes": 5599928,
+      "sha256": "ee67be3566f459362c1ee094fde2c159d33fa0390aa4ed5f5af676f9e5004347",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/lcms2-2.18.tar.gz",
+      "makeVariable": "LCMS2_TARBALL"
+    },
+    {
+      "name": "libabw-0.1.3.tar.xz",
+      "bytes": 318808,
+      "sha256": "e763a9dc21c3d2667402d66e202e3f8ef4db51b34b79ef41f56cacb86dcd6eed",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libabw-0.1.3.tar.xz",
+      "makeVariable": "ABW_TARBALL"
+    },
+    {
+      "name": "libcdr-0.1.8.tar.xz",
+      "bytes": 625836,
+      "sha256": "ced677c8300b29c91d3004bb1dddf0b99761bf5544991c26c2ee8f427e87193c",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libcdr-0.1.8.tar.xz",
+      "makeVariable": "CDR_TARBALL"
+    },
+    {
+      "name": "libe-book-0.1.3.tar.xz",
+      "bytes": 416268,
+      "sha256": "7e8d8ff34f27831aca3bc6f9cc532c2f90d2057c778963b884ff3d1e34dfe1f9",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libe-book-0.1.3.tar.xz",
+      "makeVariable": "EBOOK_TARBALL"
+    },
+    {
+      "name": "libeot-0.01.tar.bz2",
+      "bytes": 260288,
+      "sha256": "cf5091fa8e7dcdbe667335eb90a2cfdd0a3fe8f8c7c8d1ece44d9d055736a06a",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libeot-0.01.tar.bz2",
+      "makeVariable": "LIBEOT_TARBALL"
+    },
+    {
+      "name": "libepoxy-1.5.10.tar.gz",
+      "bytes": 332078,
+      "sha256": "a7ced37f4102b745ac86d6a70a9da399cc139ff168ba6b8002b4d8d43c900c15",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libepoxy-1.5.10.tar.gz",
+      "makeVariable": "EPOXY_TARBALL"
+    },
+    {
+      "name": "liberation-fonts-ttf-2.1.5.tar.gz",
+      "bytes": 2385008,
+      "sha256": "7191c669bf38899f73a2094ed00f7b800553364f90e2637010a69c0e268f25d0",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/liberation-fonts-ttf-2.1.5.tar.gz",
+      "makeVariable": "FONT_LIBERATION_TARBALL"
+    },
+    {
+      "name": "liberation-narrow-fonts-ttf-1.07.6.tar.gz",
+      "bytes": 300832,
+      "sha256": "8879d89b5ff7b506c9fc28efc31a5c0b954bbe9333e66e5283d27d20a8519ea3",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/liberation-narrow-fonts-ttf-1.07.6.tar.gz",
+      "makeVariable": "FONT_LIBERATION_NARROW_TARBALL"
+    },
+    {
+      "name": "libetonyek-0.1.13.tar.xz",
+      "bytes": 1514256,
+      "sha256": "032b71cb597edd92a0b270b916188281bc35be55296b263f6817b29adbcb1709",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libetonyek-0.1.13.tar.xz",
+      "makeVariable": "ETONYEK_TARBALL"
+    },
+    {
+      "name": "libexttextcat-3.4.7.tar.xz",
+      "bytes": 1122804,
+      "sha256": "df0a59d413a5b202573d8d4f5159e33a8538da4f8e8e60979facc64d6290cebd",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libexttextcat-3.4.7.tar.xz",
+      "makeVariable": "LIBEXTTEXTCAT_TARBALL"
+    },
+    {
+      "name": "libfreehand-0.1.2.tar.xz",
+      "bytes": 516132,
+      "sha256": "0e422d1564a6dbf22a9af598535425271e583514c0f7ba7d9091676420de34ac",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libfreehand-0.1.2.tar.xz",
+      "makeVariable": "FREEHAND_TARBALL"
+    },
+    {
+      "name": "libjpeg-turbo-3.1.3.tar.gz",
+      "bytes": 2516606,
+      "sha256": "3a13a5ba767dc8264bc40b185e41368a80d5d5f945944d1dbaa4b2fb0099f4e5",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libjpeg-turbo-3.1.3.tar.gz",
+      "makeVariable": "LIBJPEG_TURBO_TARBALL"
+    },
+    {
+      "name": "liblangtag-0.6.8.tar.bz2",
+      "bytes": 768482,
+      "sha256": "a96975b79ddd8fef6d9295c083fe3f1afa1a8898a57235d4069255ade44e5cf2",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/liblangtag-0.6.8.tar.bz2",
+      "makeVariable": "LIBLANGTAG_TARBALL"
+    },
+    {
+      "name": "libmspub-0.1.4.tar.xz",
+      "bytes": 377472,
+      "sha256": "ef36c1a1aabb2ba3b0bedaaafe717bf4480be2ba8de6f3894be5fd3702b013ba",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libmspub-0.1.4.tar.xz",
+      "makeVariable": "MSPUB_TARBALL"
+    },
+    {
+      "name": "libmwaw-0.3.22.tar.xz",
+      "bytes": 1476620,
+      "sha256": "a1a39ffcea3ff2a7a7aae0c23877ddf4918b554bf82b0de5d7ce8e7f61ea8e32",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libmwaw-0.3.22.tar.xz",
+      "makeVariable": "MWAW_TARBALL"
+    },
+    {
+      "name": "libnumbertext-1.0.11.tar.xz",
+      "bytes": 302676,
+      "sha256": "5dcb4db3b2340f81f601ce86d8d76b69e34d70f84f804192c901e4b7f84d5fb0",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libnumbertext-1.0.11.tar.xz",
+      "makeVariable": "LIBNUMBERTEXT_TARBALL"
+    },
+    {
+      "name": "libodfgen-0.1.8.tar.xz",
+      "bytes": 386156,
+      "sha256": "55200027fd46623b9bdddd38d275e7452d1b0ff8aeddcad6f9ae6dc25f610625",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libodfgen-0.1.8.tar.xz",
+      "makeVariable": "ODFGEN_TARBALL"
+    },
+    {
+      "name": "liborcus-0.20.1.tar.xz",
+      "bytes": 2246732,
+      "sha256": "ec27f30e8445a2a3f307f7e829fc446fd48193150b7f8f23bb5bfb25ec6e4e27",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/liborcus-0.20.1.tar.xz",
+      "makeVariable": "ORCUS_TARBALL"
+    },
+    {
+      "name": "libpagemaker-0.0.4.tar.xz",
+      "bytes": 306496,
+      "sha256": "66adacd705a7d19895e08eac46d1e851332adf2e736c566bef1164e7a442519d",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libpagemaker-0.0.4.tar.xz",
+      "makeVariable": "PAGEMAKER_TARBALL"
+    },
+    {
+      "name": "libpng-1.6.58.tar.xz",
+      "bytes": 1070096,
+      "sha256": "28eb403f51f0f7405249132cecfe82ea5c0ef97f1b32c5a65828814ae0d34775",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libpng-1.6.58.tar.xz",
+      "makeVariable": "LIBPNG_TARBALL"
+    },
+    {
+      "name": "libqxp-0.0.2.tar.xz",
+      "bytes": 341760,
+      "sha256": "e137b6b110120a52c98edd02ebdc4095ee08d0d5295a94316a981750095a945c",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libqxp-0.0.2.tar.xz",
+      "makeVariable": "QXP_TARBALL"
+    },
+    {
+      "name": "libre-hebrew-1.0.tar.gz",
+      "bytes": 531276,
+      "sha256": "f596257c1db706ce35795b18d7f66a4db99d427725f20e9384914b534142579a",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libre-hebrew-1.0.tar.gz",
+      "makeVariable": "FONT_LIBRE_HEBREW_TARBALL"
+    },
+    {
+      "name": "librevenge-0.0.5.tar.bz2",
+      "bytes": 534079,
+      "sha256": "5892ca6796f7a2a93d580832e907e849b19d980b40d326a283b18877ab6de0c5",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/librevenge-0.0.5.tar.bz2",
+      "makeVariable": "REVENGE_TARBALL"
+    },
+    {
+      "name": "libstaroffice-0.0.7.tar.xz",
+      "bytes": 707920,
+      "sha256": "f94fb0ad8216f97127bedef163a45886b43c62deac5e5b0f5e628e234220c8db",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libstaroffice-0.0.7.tar.xz",
+      "makeVariable": "STAROFFICE_TARBALL"
+    },
+    {
+      "name": "libvisio-0.1.10.tar.xz",
+      "bytes": 2041876,
+      "sha256": "9e9eff75112d4d92d92262ad7fc2599c21e26f8fc5ba54900efdc83c0501e472",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libvisio-0.1.10.tar.xz",
+      "makeVariable": "VISIO_TARBALL"
+    },
+    {
+      "name": "libwebp-1.6.0.tar.gz",
+      "bytes": 4296070,
+      "sha256": "e4ab7009bf0629fd11982d4c2aa83964cf244cffba7347ecd39019a9e38c4564",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libwebp-1.6.0.tar.gz",
+      "makeVariable": "LIBWEBP_TARBALL"
+    },
+    {
+      "name": "libwpd-0.10.3.tar.xz",
+      "bytes": 534712,
+      "sha256": "2465b0b662fdc5d4e3bebcdc9a79027713fb629ca2bff04a3c9251fdec42dd09",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libwpd-0.10.3.tar.xz",
+      "makeVariable": "WPD_TARBALL"
+    },
+    {
+      "name": "libwpg-0.3.4.tar.xz",
+      "bytes": 340428,
+      "sha256": "b55fda9440d1e070630eb2487d8b8697cf412c214a27caee9df69cec7c004de3",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libwpg-0.3.4.tar.xz",
+      "makeVariable": "WPG_TARBALL"
+    },
+    {
+      "name": "libwps-0.4.14.tar.xz",
+      "bytes": 719016,
+      "sha256": "365b968e270e85a8469c6b160aa6af5619a4e6c995dbb04c1ecc1b4dd13e80de",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libwps-0.4.14.tar.xz",
+      "makeVariable": "WPS_TARBALL"
+    },
+    {
+      "name": "libxml2-2.14.6.tar.xz",
+      "bytes": 2327580,
+      "sha256": "7ce458a0affeb83f0b55f1f4f9e0e55735dbfc1a9de124ee86fb4a66b597203a",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libxml2-2.14.6.tar.xz",
+      "makeVariable": "LIBXML_TARBALL"
+    },
+    {
+      "name": "libxslt-1.1.45.tar.xz",
+      "bytes": 1519992,
+      "sha256": "9acfe68419c4d06a45c550321b3212762d92f41465062ca4ea19e632ee5d216e",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libxslt-1.1.45.tar.xz",
+      "makeVariable": "LIBXSLT_TARBALL"
+    },
+    {
+      "name": "libzmf-0.0.2.tar.xz",
+      "bytes": 320952,
+      "sha256": "27051a30cb057fdb5d5de65a1f165c7153dc76e27fe62251cbb86639eb2caf22",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/libzmf-0.0.2.tar.xz",
+      "makeVariable": "ZMF_TARBALL"
+    },
+    {
+      "name": "mdds-3.1.0.tar.xz",
+      "bytes": 638576,
+      "sha256": "ca295f4c86968a7eb1f5d503ff7ae180e6605210cfb26d01658be42048c0924c",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/mdds-3.1.0.tar.xz",
+      "makeVariable": "MDDS_TARBALL"
+    },
+    {
+      "name": "mythes-1.2.5.tar.xz",
+      "bytes": 2891852,
+      "sha256": "19279f70707bbe5ffa619f2dc319f888cec0c4a8d339dc0a21330517bd6f521d",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/mythes-1.2.5.tar.xz",
+      "makeVariable": "MYTHES_TARBALL"
+    },
+    {
+      "name": "openssl-3.0.20.tar.gz",
+      "bytes": 15292815,
+      "sha256": "c80a01dfc70ece4dc21168932c37739042d404d46ccc81a5986dd75314ecda6f",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/openssl-3.0.20.tar.gz",
+      "makeVariable": "OPENSSL_TARBALL"
+    },
+    {
+      "name": "phc-winner-argon2-20190702.tar.gz",
+      "bytes": 1505307,
+      "sha256": "daf972a89577f8772602bf2eb38b6a3dd3d922bf5724d45e7f9589b5e830442c",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/phc-winner-argon2-20190702.tar.gz",
+      "makeVariable": "ARGON2_TARBALL"
+    },
+    {
+      "name": "pixman-0.42.2.tar.gz",
+      "bytes": 959669,
+      "sha256": "ea1480efada2fd948bc75366f7c349e1c96d3297d09a3fe62626e38e234a625e",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/pixman-0.42.2.tar.gz",
+      "makeVariable": "PIXMAN_TARBALL"
+    },
+    {
+      "name": "raptor2-2.0.16.tar.gz",
+      "bytes": 1750726,
+      "sha256": "089db78d7ac982354bdbf39d973baf09581e6904ac4c92a98c5caadb3de44680",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/raptor2-2.0.16.tar.gz",
+      "makeVariable": "RAPTOR_TARBALL"
+    },
+    {
+      "name": "tiff-4.7.1.tar.xz",
+      "bytes": 2358600,
+      "sha256": "b92017489bdc1db3a4c97191aa4b75366673cb746de0dce5d7a749d5954681ba",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/tiff-4.7.1.tar.xz",
+      "makeVariable": "LIBTIFF_TARBALL"
+    },
+    {
+      "name": "xmlsec1-1.3.9.tar.gz",
+      "bytes": 2377806,
+      "sha256": "a631c8cd7a6b86e6adb9f5b935d45a9cf9768b3cb090d461e8eb9d043cf9b62f",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/xmlsec1-1.3.9.tar.gz",
+      "makeVariable": "XMLSEC_TARBALL"
+    },
+    {
+      "name": "zlib-1.3.2.tar.xz",
+      "bytes": 1320064,
+      "sha256": "d7a0654783a4da529d1bb793b7ad9c3318020af77667bcae35f95d0e42a792f3",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/zlib-1.3.2.tar.xz",
+      "makeVariable": "ZLIB_TARBALL"
+    },
+    {
+      "name": "zstd-1.5.7.tar.gz",
+      "bytes": 2434947,
+      "sha256": "eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/zstd-1.5.7.tar.gz",
+      "makeVariable": "ZSTD_TARBALL"
+    },
+    {
+      "name": "zxcvbn-c-2.6.tar.gz",
+      "bytes": 1405136,
+      "sha256": "11e39f6776f9c82c68b2acb94336e32697d4ab6cdb4ac16f9583ccbdd735113a",
+      "sourceUrl": "https://dev-www.libreoffice.org/src/zxcvbn-c-2.6.tar.gz",
+      "makeVariable": "ZXCVBN_C_TARBALL"
+    }
+  ]
+}
