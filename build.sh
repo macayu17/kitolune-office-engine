@@ -68,6 +68,11 @@ from pathlib import Path
 import sys
 Path('autogen.input').write_text(Path(sys.argv[1]).read_text().replace('TARBALLS_DIR', sys.argv[2]))
 PY
+# Patch 0003 adds a font LibreOffice's own download server does not carry; fetch it pinned.
+font_zip="$build_root/tarballs/NotoSansDevanagari-v2.007.zip"
+[[ -f $font_zip ]] || curl -fL --retry 5 -o "$font_zip" \
+  https://github.com/notofonts/devanagari/releases/download/NotoSansDevanagari-v2.007/NotoSansDevanagari-v2.007.zip
+echo "820c7da45b1e63562cb41c0a8cac5d9a4202312043a3a040ed1325857ef469b1  $font_zip" | sha256sum -c -
 ./autogen.sh
 make PARALLELISM="$build_parallelism"
 ls -l workdir/installation/LibreOffice/emscripten/

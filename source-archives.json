@@ -676,6 +676,12 @@
       "sha256": "11e39f6776f9c82c68b2acb94336e32697d4ab6cdb4ac16f9583ccbdd735113a",
       "sourceUrl": "https://dev-www.libreoffice.org/src/zxcvbn-c-2.6.tar.gz",
       "makeVariable": "ZXCVBN_C_TARBALL"
+    },
+    {
+      "name": "NotoSansDevanagari-v2.007.zip",
+      "bytes": 18449254,
+      "sha256": "820c7da45b1e63562cb41c0a8cac5d9a4202312043a3a040ed1325857ef469b1",
+      "sourceUrl": "https://github.com/notofonts/devanagari/releases/download/NotoSansDevanagari-v2.007/NotoSansDevanagari-v2.007.zip"
     }
   ]
 }

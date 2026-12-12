@@ -1,0 +1,100 @@
+diff --git i/Makefile.fetch w/Makefile.fetch
+index 332a73fb5..584b1f49c 100644
+--- i/Makefile.fetch
++++ w/Makefile.fetch
+@@ -193,6 +193,7 @@ $(WORKDIR)/download: $(BUILDDIR)/config_$(gb_Side).mk $(SRCDIR)/download.lst $(S
+ 		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SERIF_ARMENIAN_TARBALL) \
+ 		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SANS_GEORGIAN_TARBALL) \
+ 		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SERIF_GEORGIAN_TARBALL) \
++		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SANS_DEVANAGARI_TARBALL) \
+ 		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SANS_LAO_TARBALL) \
+ 		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SERIF_LAO_TARBALL) \
+ 		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SANS_LISU_TARBALL) \
+diff --git i/Repository.mk w/Repository.mk
+index 731ab8507..a9453954e 100644
+--- i/Repository.mk
++++ w/Repository.mk
+@@ -1065,6 +1065,7 @@ $(eval $(call gb_Helper_register_packages_for_install,ooo_fonts,\
+ 		fonts_noto_sans_armenian \
+ 		fonts_noto_sans_georgian \
+ 		fonts_noto_sans_hebrew \
++		fonts_noto_sans_devanagari \
+ 		fonts_noto_sans_lao \
+ 		fonts_noto_sans_lisu \
+ 		fonts_noto_serif \
+diff --git i/download.lst w/download.lst
+index 1a0f447eb..a3c771eff 100644
+--- i/download.lst
++++ w/download.lst
+@@ -217,6 +217,8 @@ FONT_NOTO_SERIF_GEORGIAN_TARBALL := NotoSerifGeorgian-v2.003.zip
+ # three static lines
+ # so that git cherry-pick
+ # will not run into conflicts
++FONT_NOTO_SANS_DEVANAGARI_SHA256SUM := 820c7da45b1e63562cb41c0a8cac5d9a4202312043a3a040ed1325857ef469b1
++FONT_NOTO_SANS_DEVANAGARI_TARBALL := NotoSansDevanagari-v2.007.zip
+ FONT_NOTO_SANS_LAO_SHA256SUM := 5a87c31b1a40ef8147c1e84437e5f0ceba2d4dbbfc0b56a65821ad29870da8c0
+ FONT_NOTO_SANS_LAO_TARBALL := NotoSansLao-v2.003.zip
+ # three static lines
+diff --git i/external/more_fonts/ExternalPackage_noto_sans_devanagari.mk w/external/more_fonts/ExternalPackage_noto_sans_devanagari.mk
+new file mode 100644
+index 000000000..f575f0673
+--- /dev/null
++++ w/external/more_fonts/ExternalPackage_noto_sans_devanagari.mk
+@@ -0,0 +1,17 @@
++# -*- Mode: makefile-gmake; tab-width: 4; indent-tabs-mode: t -*-
++#
++# This file is part of the LibreOffice project.
++#
++# This Source Code Form is subject to the terms of the Mozilla Public
++# License, v. 2.0. If a copy of the MPL was not distributed with this
++# file, You can obtain one at http://mozilla.org/MPL/2.0/.
++#
++
++$(eval $(call gb_ExternalPackage_ExternalPackage,fonts_noto_sans_devanagari,font_noto_sans_devanagari))
++
++$(eval $(call gb_ExternalPackage_add_unpacked_files,fonts_noto_sans_devanagari,$(LIBO_SHARE_FOLDER)/fonts/truetype,\
++	NotoSansDevanagari/full/ttf/NotoSansDevanagari-Bold.ttf \
++	NotoSansDevanagari/full/ttf/NotoSansDevanagari-Regular.ttf \
++))
++
++# vim: set noet sw=4 ts=4:
+diff --git i/external/more_fonts/Module_more_fonts.mk w/external/more_fonts/Module_more_fonts.mk
+index cb9cd075d..7365ff10e 100644
+--- i/external/more_fonts/Module_more_fonts.mk
++++ w/external/more_fonts/Module_more_fonts.mk
+@@ -28,6 +28,7 @@ $(eval $(call gb_Module_add_targets,more_fonts,\
+ 	ExternalPackage_noto_sans_armenian \
+ 	ExternalPackage_noto_sans_georgian \
+ 	ExternalPackage_noto_sans_hebrew \
++	ExternalPackage_noto_sans_devanagari \
+ 	ExternalPackage_noto_sans_lao \
+ 	ExternalPackage_noto_sans_lisu \
+ 	ExternalPackage_noto_serif \
+@@ -62,6 +63,7 @@ $(eval $(call gb_Module_add_targets,more_fonts,\
+ 	UnpackedTarball_noto_sans_armenian \
+ 	UnpackedTarball_noto_sans_georgian \
+ 	UnpackedTarball_noto_sans_hebrew \
++	UnpackedTarball_noto_sans_devanagari \
+ 	UnpackedTarball_noto_sans_lao \
+ 	UnpackedTarball_noto_sans_lisu \
+ 	UnpackedTarball_noto_serif \
+diff --git i/external/more_fonts/UnpackedTarball_noto_sans_devanagari.mk w/external/more_fonts/UnpackedTarball_noto_sans_devanagari.mk
+new file mode 100644
+index 000000000..66356453e
+--- /dev/null
++++ w/external/more_fonts/UnpackedTarball_noto_sans_devanagari.mk
+@@ -0,0 +1,14 @@
++# -*- Mode: makefile-gmake; tab-width: 4; indent-tabs-mode: t -*-
++#
++# This file is part of the LibreOffice project.
++#
++# This Source Code Form is subject to the terms of the Mozilla Public
++# License, v. 2.0. If a copy of the MPL was not distributed with this
++# file, You can obtain one at http://mozilla.org/MPL/2.0/.
++#
++
++$(eval $(call gb_UnpackedTarball_UnpackedTarball,font_noto_sans_devanagari))
++
++$(eval $(call gb_UnpackedTarball_set_tarball,font_noto_sans_devanagari,$(FONT_NOTO_SANS_DEVANAGARI_TARBALL),0))
++
++# vim: set noet sw=4 ts=4:

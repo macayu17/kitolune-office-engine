@@ -57,3 +57,6 @@ The result is in `core/workdir/installation/LibreOffice/emscripten/`: `soffice.j
 - `0002-basic-define-isVBAEnabled-without-scripting.patch`: with scripting disabled (as in this build),
   `SbiRuntime::isVBAEnabled()` is compiled out while the BASIC value code still calls it, so the final
   link fails. Without scripting no BASIC or VBA runs, so it returns `false`.
+- `0003-more_fonts-add-noto-sans-devanagari.patch`: bundles Noto Sans Devanagari 2.007 (SIL Open Font
+  License 1.1, from https://github.com/notofonts/devanagari) like LibreOffice's other Noto fonts, so
+  Hindi and other Devanagari text renders. The font archive is in `source-archives.json`.

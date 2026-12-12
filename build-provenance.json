@@ -1,5 +1,5 @@
 {
-  "status": "built and verified 2026-12-09",
+  "status": "build 2 built and verified 2026-12-09",
   "libreoffice": {
     "tag": "libreoffice-25.8.7.3",
     "commit": "30742500f2d3eb4366ac312fa33d3dcabdb3eba5"
@@ -20,10 +20,11 @@
     "Qt": "no Qt, GTK or other GUI toolkit symbols in soffice.wasm"
   },
   "recipeSha256": {
-    "build.sh": "feea568b5a7566cc6481ac9b5cf5c9b2bfa00f733f32ca6ea9125c3f5702802e",
+    "build.sh": "f4c19a1f9d51c87856ab952475ffb084432ac94daeff512f10be46badf045331",
     "autogen.input": "8284f98bab5402457be370415d4a8b32cd4d3b84cb4b467849ceb022576bf5e7",
     "patches/0001-expat-use-dev-urandom-on-emscripten.patch": "c8add515098c79520d9f8745823eb23c08e5c21787567af6a2cdea6a261b28ca",
-    "patches/0002-basic-define-isVBAEnabled-without-scripting.patch": "240320d9c03a728bdeea341b52e4f0f1b3d927beb5db0c19c6268655bcf3b28c"
+    "patches/0002-basic-define-isVBAEnabled-without-scripting.patch": "240320d9c03a728bdeea341b52e4f0f1b3d927beb5db0c19c6268655bcf3b28c",
+    "patches/0003-more_fonts-add-noto-sans-devanagari.patch": "b99a624cbcaae61e4d0af20f100ccc53b57f3bf6a1b0dbb3f68e3badd53daaec"
   },
   "outputs": {
     "soffice.js": {
@@ -39,12 +40,12 @@
       "sha256": "82a93e13e3fbac1a6bbaa6e0232b58223e446eb8759dcd59ba3599f91a45f6d8"
     },
     "soffice.data": {
-      "bytes": 100767954,
-      "sha256": "1d9cc6774af7ede7b29c2b1ee9e9953f288badc795e62638eccfad05580482df"
+      "bytes": 101320554,
+      "sha256": "6c948289842c3b02fdfe3ebfc665731c170ef695e211591471694b2a5cd7f385"
     },
     "soffice.data.js.metadata": {
-      "bytes": 216902,
-      "sha256": "af9bae24da0b73b51fd5bb8acf4988b8fc498d39fd53f1b1d9780acda0d80ebc"
+      "bytes": 217115,
+      "sha256": "8236a86b4d499496b4fea7a0bdc8b4208cbd1bb23a1da5bca63ac299359aed08"
     }
   }
 }
