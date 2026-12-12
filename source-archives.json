@@ -682,6 +682,18 @@
       "bytes": 18449254,
       "sha256": "820c7da45b1e63562cb41c0a8cac5d9a4202312043a3a040ed1325857ef469b1",
       "sourceUrl": "https://github.com/notofonts/devanagari/releases/download/NotoSansDevanagari-v2.007/NotoSansDevanagari-v2.007.zip"
+    },
+    {
+      "name": "NotoSansThai-v2.002.zip",
+      "bytes": 4720990,
+      "sha256": "af889cc673fc714060ce5e4e088fbad32aa4c0571a19958efeaff128a22da485",
+      "sourceUrl": "https://github.com/notofonts/thai/releases/download/NotoSansThai-v2.002/NotoSansThai-v2.002.zip"
+    },
+    {
+      "name": "NotoSansCJK-OTC-Sans2.004.zip",
+      "bytes": 104680673,
+      "sha256": "528f4e1b25ff3badb0321b38d015d954c4c0de926c7830ef50e4a1948f6a3eed",
+      "sourceUrl": "https://github.com/notofonts/noto-cjk/releases/download/Sans2.004/03_NotoSansCJK-OTC.zip"
     }
   ]
 }

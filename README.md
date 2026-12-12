@@ -60,3 +60,7 @@ The result is in `core/workdir/installation/LibreOffice/emscripten/`: `soffice.j
 - `0003-more_fonts-add-noto-sans-devanagari.patch`: bundles Noto Sans Devanagari 2.007 (SIL Open Font
   License 1.1, from https://github.com/notofonts/devanagari) like LibreOffice's other Noto fonts, so
   Hindi and other Devanagari text renders. The font archive is in `source-archives.json`.
+- `0004-more_fonts-add-noto-sans-thai-and-cjk.patch`: bundles Noto Sans Thai 2.002 and Noto Sans CJK
+  2.004 Regular and Bold (both SIL Open Font License 1.1, from https://github.com/notofonts/thai and
+  https://github.com/notofonts/noto-cjk), so Thai, Chinese, Japanese and Korean text renders. The
+  font archives are in `source-archives.json`.

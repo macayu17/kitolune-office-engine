@@ -68,11 +68,15 @@ from pathlib import Path
 import sys
 Path('autogen.input').write_text(Path(sys.argv[1]).read_text().replace('TARBALLS_DIR', sys.argv[2]))
 PY
-# Patch 0003 adds a font LibreOffice's own download server does not carry; fetch it pinned.
-font_zip="$build_root/tarballs/NotoSansDevanagari-v2.007.zip"
-[[ -f $font_zip ]] || curl -fL --retry 5 -o "$font_zip" \
-  https://github.com/notofonts/devanagari/releases/download/NotoSansDevanagari-v2.007/NotoSansDevanagari-v2.007.zip
-echo "820c7da45b1e63562cb41c0a8cac5d9a4202312043a3a040ed1325857ef469b1  $font_zip" | sha256sum -c -
+# Patches 0003 and 0004 add fonts LibreOffice's own download server does not carry; fetch them pinned.
+while read -r sha name url; do
+  [[ -f $build_root/tarballs/$name ]] || curl -fL --retry 5 -o "$build_root/tarballs/$name" "$url"
+  echo "$sha  $build_root/tarballs/$name" | sha256sum -c -
+done <<'FONTS'
+820c7da45b1e63562cb41c0a8cac5d9a4202312043a3a040ed1325857ef469b1 NotoSansDevanagari-v2.007.zip https://github.com/notofonts/devanagari/releases/download/NotoSansDevanagari-v2.007/NotoSansDevanagari-v2.007.zip
+af889cc673fc714060ce5e4e088fbad32aa4c0571a19958efeaff128a22da485 NotoSansThai-v2.002.zip https://github.com/notofonts/thai/releases/download/NotoSansThai-v2.002/NotoSansThai-v2.002.zip
+528f4e1b25ff3badb0321b38d015d954c4c0de926c7830ef50e4a1948f6a3eed NotoSansCJK-OTC-Sans2.004.zip https://github.com/notofonts/noto-cjk/releases/download/Sans2.004/03_NotoSansCJK-OTC.zip
+FONTS
 ./autogen.sh
 make PARALLELISM="$build_parallelism"
 ls -l workdir/installation/LibreOffice/emscripten/

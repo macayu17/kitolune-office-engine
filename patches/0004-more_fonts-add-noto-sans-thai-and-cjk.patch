@@ -1,0 +1,149 @@
+diff --git i/Makefile.fetch w/Makefile.fetch
+index 584b1f49c..f0f55086d 100644
+--- i/Makefile.fetch
++++ w/Makefile.fetch
+@@ -194,6 +194,8 @@ $(WORKDIR)/download: $(BUILDDIR)/config_$(gb_Side).mk $(SRCDIR)/download.lst $(S
+ 		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SANS_GEORGIAN_TARBALL) \
+ 		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SERIF_GEORGIAN_TARBALL) \
+ 		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SANS_DEVANAGARI_TARBALL) \
++		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SANS_THAI_TARBALL) \
++		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SANS_CJK_TARBALL) \
+ 		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SANS_LAO_TARBALL) \
+ 		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SERIF_LAO_TARBALL) \
+ 		$(call fetch_Optional,MORE_FONTS,FONT_NOTO_SANS_LISU_TARBALL) \
+diff --git i/Repository.mk w/Repository.mk
+index a9453954e..993314e54 100644
+--- i/Repository.mk
++++ w/Repository.mk
+@@ -1066,6 +1066,8 @@ $(eval $(call gb_Helper_register_packages_for_install,ooo_fonts,\
+ 		fonts_noto_sans_georgian \
+ 		fonts_noto_sans_hebrew \
+ 		fonts_noto_sans_devanagari \
++		fonts_noto_sans_thai \
++		fonts_noto_sans_cjk \
+ 		fonts_noto_sans_lao \
+ 		fonts_noto_sans_lisu \
+ 		fonts_noto_serif \
+diff --git i/download.lst w/download.lst
+index a3c771eff..b99cd76a0 100644
+--- i/download.lst
++++ w/download.lst
+@@ -219,6 +219,10 @@ FONT_NOTO_SERIF_GEORGIAN_TARBALL := NotoSerifGeorgian-v2.003.zip
+ # will not run into conflicts
+ FONT_NOTO_SANS_DEVANAGARI_SHA256SUM := 820c7da45b1e63562cb41c0a8cac5d9a4202312043a3a040ed1325857ef469b1
+ FONT_NOTO_SANS_DEVANAGARI_TARBALL := NotoSansDevanagari-v2.007.zip
++FONT_NOTO_SANS_THAI_SHA256SUM := af889cc673fc714060ce5e4e088fbad32aa4c0571a19958efeaff128a22da485
++FONT_NOTO_SANS_THAI_TARBALL := NotoSansThai-v2.002.zip
++FONT_NOTO_SANS_CJK_SHA256SUM := 528f4e1b25ff3badb0321b38d015d954c4c0de926c7830ef50e4a1948f6a3eed
++FONT_NOTO_SANS_CJK_TARBALL := NotoSansCJK-OTC-Sans2.004.zip
+ FONT_NOTO_SANS_LAO_SHA256SUM := 5a87c31b1a40ef8147c1e84437e5f0ceba2d4dbbfc0b56a65821ad29870da8c0
+ FONT_NOTO_SANS_LAO_TARBALL := NotoSansLao-v2.003.zip
+ # three static lines
+diff --git i/external/more_fonts/ExternalPackage_noto_sans_cjk.mk w/external/more_fonts/ExternalPackage_noto_sans_cjk.mk
+new file mode 100644
+index 000000000..b46e61e2e
+--- /dev/null
++++ w/external/more_fonts/ExternalPackage_noto_sans_cjk.mk
+@@ -0,0 +1,17 @@
++# -*- Mode: makefile-gmake; tab-width: 4; indent-tabs-mode: t -*-
++#
++# This file is part of the LibreOffice project.
++#
++# This Source Code Form is subject to the terms of the Mozilla Public
++# License, v. 2.0. If a copy of the MPL was not distributed with this
++# file, You can obtain one at http://mozilla.org/MPL/2.0/.
++#
++
++$(eval $(call gb_ExternalPackage_ExternalPackage,fonts_noto_sans_cjk,font_noto_sans_cjk))
++
++$(eval $(call gb_ExternalPackage_add_unpacked_files,fonts_noto_sans_cjk,$(LIBO_SHARE_FOLDER)/fonts/truetype,\
++	NotoSansCJK-Bold.ttc \
++	NotoSansCJK-Regular.ttc \
++))
++
++# vim: set noet sw=4 ts=4:
+diff --git i/external/more_fonts/ExternalPackage_noto_sans_thai.mk w/external/more_fonts/ExternalPackage_noto_sans_thai.mk
+new file mode 100644
+index 000000000..a65f8cdf7
+--- /dev/null
++++ w/external/more_fonts/ExternalPackage_noto_sans_thai.mk
+@@ -0,0 +1,17 @@
++# -*- Mode: makefile-gmake; tab-width: 4; indent-tabs-mode: t -*-
++#
++# This file is part of the LibreOffice project.
++#
++# This Source Code Form is subject to the terms of the Mozilla Public
++# License, v. 2.0. If a copy of the MPL was not distributed with this
++# file, You can obtain one at http://mozilla.org/MPL/2.0/.
++#
++
++$(eval $(call gb_ExternalPackage_ExternalPackage,fonts_noto_sans_thai,font_noto_sans_thai))
++
++$(eval $(call gb_ExternalPackage_add_unpacked_files,fonts_noto_sans_thai,$(LIBO_SHARE_FOLDER)/fonts/truetype,\
++	NotoSansThai/full/ttf/NotoSansThai-Bold.ttf \
++	NotoSansThai/full/ttf/NotoSansThai-Regular.ttf \
++))
++
++# vim: set noet sw=4 ts=4:
+diff --git i/external/more_fonts/Module_more_fonts.mk w/external/more_fonts/Module_more_fonts.mk
+index 7365ff10e..bba5a7fcc 100644
+--- i/external/more_fonts/Module_more_fonts.mk
++++ w/external/more_fonts/Module_more_fonts.mk
+@@ -29,6 +29,8 @@ $(eval $(call gb_Module_add_targets,more_fonts,\
+ 	ExternalPackage_noto_sans_georgian \
+ 	ExternalPackage_noto_sans_hebrew \
+ 	ExternalPackage_noto_sans_devanagari \
++	ExternalPackage_noto_sans_thai \
++	ExternalPackage_noto_sans_cjk \
+ 	ExternalPackage_noto_sans_lao \
+ 	ExternalPackage_noto_sans_lisu \
+ 	ExternalPackage_noto_serif \
+@@ -64,6 +66,8 @@ $(eval $(call gb_Module_add_targets,more_fonts,\
+ 	UnpackedTarball_noto_sans_georgian \
+ 	UnpackedTarball_noto_sans_hebrew \
+ 	UnpackedTarball_noto_sans_devanagari \
++	UnpackedTarball_noto_sans_thai \
++	UnpackedTarball_noto_sans_cjk \
+ 	UnpackedTarball_noto_sans_lao \
+ 	UnpackedTarball_noto_sans_lisu \
+ 	UnpackedTarball_noto_serif \
+diff --git i/external/more_fonts/UnpackedTarball_noto_sans_cjk.mk w/external/more_fonts/UnpackedTarball_noto_sans_cjk.mk
+new file mode 100644
+index 000000000..292661c6d
+--- /dev/null
++++ w/external/more_fonts/UnpackedTarball_noto_sans_cjk.mk
+@@ -0,0 +1,14 @@
++# -*- Mode: makefile-gmake; tab-width: 4; indent-tabs-mode: t -*-
++#
++# This file is part of the LibreOffice project.
++#
++# This Source Code Form is subject to the terms of the Mozilla Public
++# License, v. 2.0. If a copy of the MPL was not distributed with this
++# file, You can obtain one at http://mozilla.org/MPL/2.0/.
++#
++
++$(eval $(call gb_UnpackedTarball_UnpackedTarball,font_noto_sans_cjk))
++
++$(eval $(call gb_UnpackedTarball_set_tarball,font_noto_sans_cjk,$(FONT_NOTO_SANS_CJK_TARBALL),0))
++
++# vim: set noet sw=4 ts=4:
+diff --git i/external/more_fonts/UnpackedTarball_noto_sans_thai.mk w/external/more_fonts/UnpackedTarball_noto_sans_thai.mk
+new file mode 100644
+index 000000000..b4c24ff41
+--- /dev/null
++++ w/external/more_fonts/UnpackedTarball_noto_sans_thai.mk
+@@ -0,0 +1,14 @@
++# -*- Mode: makefile-gmake; tab-width: 4; indent-tabs-mode: t -*-
++#
++# This file is part of the LibreOffice project.
++#
++# This Source Code Form is subject to the terms of the Mozilla Public
++# License, v. 2.0. If a copy of the MPL was not distributed with this
++# file, You can obtain one at http://mozilla.org/MPL/2.0/.
++#
++
++$(eval $(call gb_UnpackedTarball_UnpackedTarball,font_noto_sans_thai))
++
++$(eval $(call gb_UnpackedTarball_set_tarball,font_noto_sans_thai,$(FONT_NOTO_SANS_THAI_TARBALL),0))
++
++# vim: set noet sw=4 ts=4:
